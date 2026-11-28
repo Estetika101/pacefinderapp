@@ -1,5 +1,9 @@
 # Changelog
 
+## Retired (2026-11-28)
+
+Pacefinder is no longer maintained. pacefinder.app now redirects to this repository. No further releases are planned; the last published build stays available on the Releases page.
+
 ## v0.7.6-rc2 — Auto-updater validation (2026-06-14)
 
 Pre-release dry run for the in-app update checker + auto-updater ([#250](https://github.com/Estetika101/pacefinderapp/pull/250)). First build to carry it, so it exercises the full path through the pipeline:

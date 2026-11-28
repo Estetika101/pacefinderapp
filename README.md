@@ -1,5 +1,8 @@
 # Pacefinder
 
+> [!WARNING]
+> **Pacefinder is retired (November 2026).** It is no longer maintained, and pacefinder.app has been shut down and now redirects here. The code stays available under the MIT license. Existing installs keep working locally, but there will be no more releases, fixes or support, and issues and pull requests won't be reviewed.
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![Latest tag](https://img.shields.io/github/v/tag/Estetika101/pacefinderapp?label=version)](https://github.com/Estetika101/pacefinderapp/tags)
@@ -9,8 +12,6 @@ Records UDP telemetry from Forza Motorsport. Saves every session automatically a
 Start a race. It records. Stop racing. It stops.
 
 Runs on any always-on machine — Mac, Windows, Linux, Raspberry Pi. Pure Python 3.9+, one external dependency (`anthropic`, only needed for AI coaching).
-
-**[pacefinder.app](https://pacefinder.app)**
 
 ---
 
@@ -80,7 +81,7 @@ Python 3.9+ required — download from [python.org/downloads](https://python.org
 
 Open `http://localhost:8000` and point your game's Data Out to this machine's IP.
 
-Full setup guide at [pacefinder.app](https://pacefinder.app#install)
+The setup guide that lived at pacefinder.app is no longer online; the install steps above are the reference.
 
 ---
 
